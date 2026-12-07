@@ -1,5 +1,6 @@
 {
   "name": "yggdrasight",
+  "license": "MIT",
   "private": true,
   "scripts": {
     "dev": "turbo run dev",
