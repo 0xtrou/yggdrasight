@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/Redis-7-DC382D?style=flat-square&logo=redis&logoColor=white" />
     <img src="https://img.shields.io/badge/Docker-required-2496ED?style=flat-square&logo=docker&logoColor=white" />
     <img src="https://img.shields.io/badge/pnpm-9-F69220?style=flat-square&logo=pnpm&logoColor=white" />
-    <img src="https://img.shields.io/badge/license-private-red?style=flat-square" />
+    <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" />
   </p>
 </div>
 
@@ -322,3 +322,9 @@ Yggdrasight supports manual and automated trading signals. Each signal carries:
 ## License
 
 Private research project. Not financial advice.
+
+---
+
+## License
+
+[MIT](./LICENSE). The bundled `docker/mirofish/` is a separate project under AGPL-3.0 and keeps [its own license](./docker/mirofish/LICENSE).
